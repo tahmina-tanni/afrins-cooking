@@ -99,7 +99,7 @@ export default async function HomePage() {
                 {/* Culinary Badge */}
                 <div className="inline-flex items-center space-x-2.5 px-4 py-1.5 rounded-full bg-emerald-950/80 border border-emerald-500/30 text-emerald-300 text-xs font-bold shadow-inner">
                   <Sparkles className="w-3.5 h-3.5 text-amber-400" />
-                  <span>The Private Atelier of Tahmina Tanni</span>
+                  <span>Where Flavor Meets Passion 🍽️</span>
                   <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse" />
                 </div>
 
