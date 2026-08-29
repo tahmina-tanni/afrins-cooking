@@ -71,7 +71,7 @@ export default function RegisterPage() {
               Afrin&apos;s Cooking
             </span>
             <span className="text-[10px] font-black uppercase tracking-widest text-emerald-800">
-              Tahmina Tanni Studio
+               Studio
             </span>
           </div>
         </Link>
@@ -98,7 +98,7 @@ export default function RegisterPage() {
             <Input
               label="Chef / Display Name"
               type="text"
-              placeholder="e.g. Tahmina Tanni"
+              placeholder="e.g. Afrin "
               value={name}
               onChange={(e) => setName(e.target.value)}
               icon={<User className="w-4 h-4" />}

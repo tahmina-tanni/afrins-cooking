@@ -28,7 +28,7 @@ export const Footer: React.FC = () => {
               </div>
             </Link>
             <p className="text-xs sm:text-sm text-slate-400 leading-relaxed max-w-md">
-              A private culinary atelier curated by <strong className="text-white">Tahmina Tanni</strong>. Dedicated to authentic heritage flavors, foolproof kitchen ratios, and celebrating the art of home gastronomy.
+              A private culinary atelier curated by <strong className="text-white">Farjana Afrin</strong>. Dedicated to authentic heritage flavors, foolproof kitchen ratios, and celebrating the art of home gastronomy.
             </p>
 
             {/* Newsletter Mini Card */}
@@ -101,7 +101,7 @@ export const Footer: React.FC = () => {
         </div>
 
         <div className="border-t border-slate-900 pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
-          <p>© {new Date().getFullYear()} Afrin&apos;s Cooking by Tahmina Tanni. All culinary rights reserved.</p>
+          <p>© {new Date().getFullYear()} Afrin&apos;s Cooking. All culinary rights reserved.</p>
           <div className="flex items-center space-x-1">
             <span>Crafted with passion &amp; tested with</span>
             <Heart className="w-3.5 h-3.5 text-emerald-500 fill-emerald-500 inline mx-0.5" />

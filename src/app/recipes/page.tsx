@@ -51,7 +51,7 @@ export default async function RecipesPage({ searchParams }: RecipesPageProps) {
                 Handcrafted Cookbook <span className="text-slate-400 font-normal text-2xl sm:text-4xl">({total})</span>
               </h1>
               <p className="text-xs sm:text-sm text-slate-500 max-w-xl font-normal">
-                Explore tried and tested dishes curated by Tahmina Tanni and our passionate community of home chefs.
+                Explore tried and tested dishes curated by Farjana Afrin and our passionate community of home chefs.
               </p>
             </div>
 

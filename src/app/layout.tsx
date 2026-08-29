@@ -15,9 +15,9 @@ const playfair = Playfair_Display({
 });
 
 export const metadata: Metadata = {
-  title: "Afrin's Cooking — Homemade Culinary Stories by Tahmina Tanni",
+  title: "Afrin's Cooking — Homemade Culinary Stories by Afrin",
   description:
-    "Explore authentic homemade recipes, regional delicacies, and artisan cooking techniques by Tahmina Tanni and a passionate food community.",
+    "Explore authentic homemade recipes, regional delicacies, and artisan cooking techniques by Afrin and a passionate food community.",
 };
 
 export default function RootLayout({

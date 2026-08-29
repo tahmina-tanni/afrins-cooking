@@ -198,7 +198,7 @@ export default async function HomePage() {
                         Rosemary Garlic Glazed Lamb Cutlets
                       </h3>
                       <p className="text-xs text-slate-300">
-                        Curated by Tahmina Tanni • Tested with pan-seared garlic butter reduction
+                        Curated by Farjana Afrin • Tested with pan-seared garlic butter reduction
                       </p>
                     </div>
                   </div>
@@ -207,7 +207,7 @@ export default async function HomePage() {
                   <div className="absolute -bottom-5 -left-5 bg-white/95 backdrop-blur-md p-3.5 rounded-2xl shadow-2xl border border-slate-200 hidden sm:flex items-center space-x-3 animate-float">
                     <img
                       src="https://images.unsplash.com/photo-1577219491135-ce391730fb2c?auto=format&fit=crop&w=150&q=80"
-                      alt="Tahmina Tanni"
+                      alt="Silvia"
                       className="w-11 h-11 rounded-xl object-cover ring-2 ring-emerald-500"
                     />
                     <div>
@@ -315,7 +315,7 @@ export default async function HomePage() {
                 <div className="relative">
                   <img
                     src="https://images.unsplash.com/photo-1577219491135-ce391730fb2c?auto=format&fit=crop&w=500&q=80"
-                    alt="Chef Tahmina Tanni"
+                    alt="Chef URA"
                     className="w-52 h-52 sm:w-64 sm:h-64 rounded-3xl object-cover ring-4 ring-emerald-500/30 shadow-2xl"
                   />
                   <div className="absolute -bottom-3 -right-3 bg-amber-400 text-slate-950 p-2.5 rounded-2xl shadow-lg font-black text-xs">
@@ -334,7 +334,7 @@ export default async function HomePage() {
                 </h2>
 
                 <p className="text-slate-300 text-xs sm:text-sm leading-relaxed max-w-xl font-normal">
-                  Founded by <strong>Tahmina Tanni</strong>, Afrin&apos;s Cooking was built to eliminate guesswork from gourmet cooking. Every single recipe is tested with exact spice measurements and foolproof steps.
+                  Founded by <strong>Farjana Afrin</strong>, Afrin&apos;s Cooking was built to eliminate guesswork from gourmet cooking. Every single recipe is tested with exact spice measurements and foolproof steps.
                 </p>
 
                 <div className="flex flex-wrap items-center justify-center lg:justify-start gap-6 pt-3 text-slate-300 text-xs font-bold">
@@ -390,7 +390,7 @@ export default async function HomePage() {
                 Have a Secret Family Recipe to Share?
               </h2>
               <p className="text-emerald-100 text-xs sm:text-sm leading-relaxed font-normal">
-                Join Tahmina Tanni&apos;s culinary community. Publish your recipes, upload photos, and inspire cooks worldwide.
+                Join Afrin's culinary community. Publish your recipes, upload photos, and inspire cooks worldwide.
               </p>
             </div>
             <div className="shrink-0 flex items-center gap-3">
