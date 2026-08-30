@@ -123,7 +123,7 @@ export default async function RecipeDetailPage({ params }: RecipeDetailPageProps
                         {recipe.author?.name?.charAt(0) || 'C'}
                       </div>
                     )}
-                    <span className="font-bold text-slate-100">{recipe.author?.name || 'Tahmina Tanni'}</span>
+                    <span className="font-bold text-slate-100">{recipe.author?.name || 'Frajana Afrin'}</span>
                   </div>
                   <span>•</span>
                   <span>Curated on {formatDate(recipe.createdAt)}</span>

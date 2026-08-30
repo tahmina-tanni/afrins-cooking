@@ -1,6 +1,6 @@
 # 🌿 Afrin's Cooking — Private Culinary Atelier
 
-> **A luxury, next-generation culinary platform and interactive recipe cookbook curated by Tahmina Tanni.**  
+> **A luxury, next-generation culinary platform and interactive recipe cookbook curated by Farjana Afrin .**  
 > Built with Next.js 14 (App Router), React 18, TypeScript, Tailwind CSS, and Prisma ORM.
 
 ---
@@ -18,7 +18,7 @@ The platform features a **100% custom Luxe Emerald Gastronomy & Obsidian Command
 ## 🍽️ Key Features
 
 ### 1. 🌟 Public Experience
-- **Dynamic Bento-Hero**: Instant keyword discovery, trending recipe pills, and Chef Tahmina Tanni's featured culinary masterpiece.
+- **Dynamic Bento-Hero**: Instant keyword discovery, trending recipe pills, and Chef Frajana Afrin's featured culinary masterpiece.
 - **Culinary Directory**: Meal & mood collections (Artisan Breakfast, Royal Heritage, Midday Bowls, Express 15-Min Meals, Gourmet Confections).
 - **Cookbook Catalog**: Real-time multi-filter deck (Search, Category, Difficulty, Cuisine, and Sort by Newest/Rating/Time).
 - **Magazine-Grade Recipe View**:
@@ -130,7 +130,7 @@ After running the seed script, you can log in with:
 | Account Type | Email | Password | Role |
 | :--- | :--- | :--- | :--- |
 | **System Administrator** | `admin@afrincooking.com` | `admin123` | `ADMIN` |
-| **Tahmina Tanni (Head Chef)** | `tahmina@afrincooking.com` | `password123` | `USER` |
+| **Farjana Afrin (Head Chef)** | `tahmina@afrincooking.com` | `password123` | `USER` |
 
 ---
 
@@ -145,5 +145,5 @@ npm start
 ---
 
 ## 📄 License
-MIT © Afrin's Cooking — Curated by Tahmina Tanni.
+MIT © Afrin's Cooking — Curated by Farjana Afrin.
 

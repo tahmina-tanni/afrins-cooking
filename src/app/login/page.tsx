@@ -122,7 +122,7 @@ export default function LoginPage() {
               Afrin&apos;s Cooking
             </span>
             <span className="text-[10px] font-black uppercase tracking-widest text-emerald-800">
-              Tahmina Tanni Studio
+               Studio
             </span>
           </div>
         </Link>

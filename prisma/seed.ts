@@ -15,7 +15,7 @@ async function main() {
     where: { email: 'tahmina@afrinscooking.com' },
     update: {},
     create: {
-      name: 'Tahmina Tanni',
+      name: 'Farjana Afrin',
       email: 'tahmina@afrinscooking.com',
       password: adminPassword,
       role: 'ADMIN',

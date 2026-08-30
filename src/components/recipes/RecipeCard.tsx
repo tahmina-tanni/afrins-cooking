@@ -96,7 +96,7 @@ export const RecipeCard: React.FC<RecipeCardProps> = ({ recipe }) => {
               </div>
             )}
             <span className="text-xs font-semibold text-slate-700 truncate max-w-[110px]">
-              {recipe.author?.name || 'Tahmina Tanni'}
+              {recipe.author?.name || 'Afrin'}
             </span>
           </div>
 
